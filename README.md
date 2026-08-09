@@ -1,73 +1,50 @@
-<h1 align="center">Hi 👋, I'm Savindi Silva</h1>
-<h3 align="center">A passionate Full Stack Developer / Software Engineer from [Your Country]</h3>
+# Hi there, I'm Savindi Silva 👋
 
-<br>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=savisilva61&color=blueviolet&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/YOUR-USERNAME-HERE?label=Follow&style=flat-square&logo=github" alt="GitHub Followers" />
-</p>
+I am a Software Engineering student passionate about building intuitive digital experiences and solving complex problems. I specialize in mobile application development and database management, with a keen interest in software architecture and cryptography.
 
 ---
 
-### 👨‍💻 About Me
-* 🔭 I’m currently working on **[Current Project / Tech Stack]**
-* 🌱 I’m currently learning **[New Skill / Technology]**
-* 💬 Ask me about **[Your Expertise, e.g., JavaScript, React, Node.js]**
-* 📫 How to reach me: **[Your Email / LinkedIn]**
+### 💻 About Me
+* 🎓 **Currently Studying:** Software Engineering
+* 📱 **Main Focus:** Cross-platform mobile development and robust backend database design.
+* 🚀 **Currently Building:** Expanding my mobile portfolio and exploring secure application development.
+* 🤝 **Beyond the Screen:** Active member of a university music club, organizing events and managing promotional and fundraising activities (like Maruthaya 3.0). I believe in balancing technical skills with leadership and community building.
+* 📫 **How to reach me:** [Connect with me on LinkedIn (Savindi Upadya Silva)](https://www.linkedin.com/in/savindi-upadya-silva/)
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Skills
 
-<p align="left">
-  <!-- Languages -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  
-  <!-- Frontend -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" alt="tailwindcss" width="40" height="40"/>
+**Languages & Frameworks:**
+* Flutter
+* Dart
+* SQL & PL/SQL
 
-  <!-- Backend -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="40" height="40"/>
-  
-  <!-- Databases & Tools -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
-</p>
+**Core Competencies:**
+* Mobile Application Development
+* Database Management & Design
+* Software Architecture
+* Applied Cryptography
+* UI Wireframing & Prototyping
 
 ---
 
-### 📊 GitHub Stats
+### 📂 Highlighted Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=savisilva61&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
+*   **GreenBite**
+    *   *Description:* A mobile application built from the ground up using Flutter. Handled everything from drafting project proposals and generating UI wireframes to managing technical dependencies and application logic.
+    *   *Technologies:* Flutter, Dart
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-USERNAME-HERE&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=savisilva61&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+*   **Cryptography Implementation & Research**
+    *   *Description:* A comprehensive academic project involving research, implementation documentation, and secure system design.
+    *   *Technologies:* Cryptographic protocols, Technical Documentation
 
 ---
 
-### connect with me:
-<p align="left">
-  <a href="https://linkedin.com/in/Savindi Upadya Silva" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://twitter.com/YOUR-TWITTER-USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
-  </a>
-</p>
+### 📈 GitHub Stats
+
+![Savindi's GitHub stats](https://github-readme-stats.vercel.app/api?username=savisilva61&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=savisilva61&layout=compact&theme=radical)
+
+---
+*Let's connect and build something awesome!*
