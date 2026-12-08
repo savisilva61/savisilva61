@@ -1,4 +1,4 @@
-<!-- Professional GitHub Profile README for Savindi Silva -->
+
 
 <h1 align="center">
   👋 Hi, I'm <span style="color:#00E5FF;">Savindi Silva</span>
@@ -44,12 +44,8 @@
 
 ---
 
-### 📊 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=savisilva61&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5FF&icon_color=00E5FF" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=savisilva61&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5FF" height="165" alt="Top Languages" />
-</p>
+## 📊 GitHub Stats
+![GitHub Streak](https://streak-stats.demolab.com?user=savisilva61&theme=dark&hide_border=true)
 
 ---
 
